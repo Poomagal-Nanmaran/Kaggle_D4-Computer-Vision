@@ -1,0 +1,1 @@
+conda install numpy pandas pillow matplotlib scikit-learn pytorch torchvision tqdm -c pytorch -c conda-forge
